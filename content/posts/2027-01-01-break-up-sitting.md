@@ -1,9 +1,9 @@
 ---
-title: "お正月の「座りっぱなし」に一息 30分に一度、立ち上がる新習慣"
+title: "お正月の「座りっぱなし」にひと息 30分に一度、立ち上がる新しい習慣"
 description: "こたつやソファでくつろぐお正月は、気づけば何時間も座ったままになりがちです。厚生労働省のガイドを手がかりに、暮らしの中でこまめに体を動かす小さな工夫をまとめました。"
 date: 2027-01-01
 category: wellness
-keyword: "座りっぱなしに一息"
+keyword: "座りっぱなしにひと息"
 image: "https://images.unsplash.com/photo-1545386673-7723f55e5490?w=1600&q=80&auto=format&fit=crop"
 image_credit: "Daiga Ellaby / Unsplash"
 sources:
